@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "component": {
+    "id": "blackcat-deployer",
+    "name": "BlackCat Deployer",
+    "description": "Deployment orchestration (Terraform/Helm) for BlackCat stacks; optional ops tooling.",
+    "homepage": "https://github.com/blackcatacademy/blackcat-deployer",
+    "composer_package": "blackcatacademy/blackcat-deployer"
+  },
+  "cli": {
+    "entrypoints": [
+      {
+        "id": "deployer",
+        "command": "deployer",
+        "summary": "Deployment orchestration (Terraform/Helm) tooling.",
+        "type": "builtin"
+      }
+    ]
+  }
+}
