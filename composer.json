@@ -1,0 +1,35 @@
+{
+    "name": "blackcatacademy/blackcat-deployer",
+    "description": "Deployment orchestration (Terraform/Helm) for BlackCat stacks; optional ops tooling.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "BlackCat\\Deployer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BlackCat\\Deployer\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.11",
+        "phpstan/phpstan-phpunit": "^1.4",
+        "phpunit/phpunit": "^11.0"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit --colors=always",
+        "stan": "vendor/bin/phpstan analyse --configuration=phpstan.neon"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+
